@@ -1,16 +1,28 @@
-## Hi There
-  i'm emmanuel
-<!--
-**Manutvv/Manutvv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, I'm Emmanuel 👋
 
-Here are some ideas to get you started:
+I'm a software developer student at **Vantaa Vocational College Varia** (graduating May 2027), based in Finland. I build web apps, from the UI down to the API and database.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🇫🇮 Finnish · 🇬🇧 English
+
+### What I've worked on
+
+- **Route planning map (internship at CoreOrient)**: multi-stop waypoint routing with an Express API and a React + Leaflet UI, rides loaded from SQLite, and bus stop data from OpenStreetMap (Overpass / Nominatim).
+- **Hani Beauty & Hair**: website and booking-request backend for a hair salon in Töölö, Helsinki, with visitor reviews, star ratings and an admin page for moderation.
+- **[Portfolio](https://manutvv.github.io/portfolio/)**: school projects built with HTML and CSS.
+
+### Tools I use
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat&logo=svelte&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+### Right now
+
+- 🌱 Learning TypeScript and PostgreSQL
+- 🔎 Looking for a part-time developer role alongside my studies
